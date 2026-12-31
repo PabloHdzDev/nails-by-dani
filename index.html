@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nails by Dani · Estudio de uñas en Zapopan</title>
+<meta name="description" content="Así puede verse la página de tu estudio: servicios con precios, galería de diseños y citas por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Pablo Dev">
+<meta property="og:url" content="https://pablohdzdev.github.io/nails-by-dani/">
+<meta property="og:title" content="Página web para estudio de uñas | Demo de Pablo Dev">
+<meta property="og:description" content="Así puede verse la página de tu estudio: servicios con precios, galería de diseños y citas por WhatsApp.">
+<meta property="og:image" content="https://pablohdzdev.github.io/nails-by-dani/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada de la demo de página web para estudio de uñas">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -38,8 +50,11 @@ tailwind.config = { theme: { extend: {
 </head>
 <body class="bg-surface font-sans text-ink antialiased">
 
+<!-- Aviso de demo: quitar al usar esta página con un cliente -->
+<p class="bg-[#0B1220] text-white text-center text-[13px] leading-5 px-4 py-1.5">Demo de Pablo Dev. <a href="https://wa.me/523328412707?text=Hola%20Pablo%2C%20vi%20la%20demo%20de%20Nails%20by%20Dani%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="inline-block px-1 py-1.5 font-semibold text-[#22D3EE] underline underline-offset-4">Quiero una página así</a></p>
+
 <!-- Header: logo + nav (desktop) + CTA -->
-<header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(42,29,24,0.04)]" style="padding-top:env(safe-area-inset-top,0px)">
+<header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(42,29,24,0.04)]" style="padding-top:env(safe-area-inset-top,0px)">
   <div class="wrap h-16 flex items-center justify-between">
     <a href="#" class="font-display text-[22px] font-medium text-primary tracking-tight">Nails by Dani</a>
     <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink-soft" aria-label="Principal">
@@ -48,11 +63,11 @@ tailwind.config = { theme: { extend: {
       <a href="#como-agendar" class="hover:text-primary transition-colors">Cómo agendar</a>
       <a href="#ubicacion" class="hover:text-primary transition-colors">Ubicación</a>
     </nav>
-    <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn min-h-[44px] px-5 bg-primary-container text-on-primary text-xs uppercase tracking-wider hover:bg-primary">Agendar</a>
+    <a href="https://wa.me/523328412707?text=Hola%2C%20quiero%20agendar%20una%20cita.%20%28Prueba%20desde%20la%20demo%20de%20Nails%20by%20Dani%29" target="_blank" rel="noopener noreferrer" class="btn min-h-[44px] px-5 bg-primary-container text-on-primary text-xs uppercase tracking-wider hover:bg-primary">Agendar</a>
   </div>
 </header>
 
-<main class="pt-16 pb-24 md:pb-0">
+<main class="pb-24 md:pb-0">
 
   <!-- Hero -->
   <section class="wrap py-6 md:py-16 grid md:grid-cols-2 md:gap-14 md:items-center">
@@ -68,7 +83,7 @@ tailwind.config = { theme: { extend: {
       <span class="eyebrow hidden md:block">Estudio de uñas · Zapopan</span>
       <h1 class="hidden md:block font-display text-6xl leading-[1.1] tracking-tight">Uñas que se notan</h1>
       <p class="text-[17px] leading-7 font-light text-ink-soft md:text-xl md:max-w-md">Gel, acrílico y diseños a tu estilo, solo con cita.</p>
-      <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn gap-2 py-4 px-8 rounded-xl bg-secondary text-on-secondary text-base shadow-md md:self-start">
+      <a href="https://wa.me/523328412707?text=Hola%2C%20quiero%20agendar%20una%20cita.%20%28Prueba%20desde%20la%20demo%20de%20Nails%20by%20Dani%29" target="_blank" rel="noopener noreferrer" class="btn gap-2 py-4 px-8 rounded-xl bg-secondary text-on-secondary text-base shadow-md md:self-start">
         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.511 2 2.024 6.488 2.024 12.008c0 1.839.502 3.565 1.378 5.062L2 22l5.062-1.33a9.96 9.96 0 0 0 4.969 1.338h.004c5.517 0 10.007-4.488 10.007-10.008C22.042 6.488 17.551 2 12.031 2zm0 18.293a8.27 8.27 0 0 1-4.223-1.155l-.303-.18-3.137.823.837-3.06-.197-.314a8.277 8.277 0 0 1-1.272-4.399c0-4.57 3.717-8.288 8.292-8.288 2.215 0 4.298.863 5.864 2.43a8.23 8.23 0 0 1 2.427 5.863c-.001 4.572-3.722 8.289-8.288 8.289z"/></svg>
         Agenda tu cita por WhatsApp
       </a>
@@ -104,7 +119,7 @@ tailwind.config = { theme: { extend: {
         </div>
       </div>
       <div class="mt-8 text-center">
-        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-primary py-2 hover:opacity-80">
+        <a href="https://wa.me/523328412707?text=Hola%2C%20quiero%20consultar%20un%20dise%C3%B1o.%20%28Prueba%20desde%20la%20demo%20de%20Nails%20by%20Dani%29" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-primary py-2 hover:opacity-80">
           Consultar diseño previo por WhatsApp <span class="material-symbols-outlined text-base">arrow_forward</span>
         </a>
       </div>
@@ -204,17 +219,19 @@ tailwind.config = { theme: { extend: {
     <span class="font-display text-[22px] font-medium">Nails by Dani</span>
     <p class="text-[13px] leading-5 font-light text-ink-soft mt-1 max-w-xs">Manicura de autor y arte botánico en uñas. Creado con calma y dedicación en Zapopan.</p>
     <div class="flex items-center gap-8 my-6">
-      <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 hover:text-primary transition-colors"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.511 2 2.024 6.488 2.024 12.008c0 1.839.502 3.565 1.378 5.062L2 22l5.062-1.33a9.96 9.96 0 0 0 4.969 1.338h.004c5.517 0 10.007-4.488 10.007-10.008C22.042 6.488 17.551 2 12.031 2z"/></svg><span class="text-[11px]">WhatsApp</span></a>
+      <a href="https://wa.me/523328412707?text=Hola%20Pablo%2C%20vi%20la%20demo%20de%20Nails%20by%20Dani%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 hover:text-primary transition-colors"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.511 2 2.024 6.488 2.024 12.008c0 1.839.502 3.565 1.378 5.062L2 22l5.062-1.33a9.96 9.96 0 0 0 4.969 1.338h.004c5.517 0 10.007-4.488 10.007-10.008C22.042 6.488 17.551 2 12.031 2z"/></svg><span class="text-[11px]">WhatsApp</span></a>
       <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 hover:text-primary transition-colors"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg><span class="text-[11px]">@nailsbydani.zpn</span></a>
       <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 hover:text-primary transition-colors"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.675 0h-21.35C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24h11.495v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24h-1.918c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg><span class="text-[11px]">Facebook</span></a>
     </div>
     <p class="text-[11px] font-semibold uppercase tracking-wider text-primary">Citas exclusivas vía mensaje · Zapopan, Jal.</p>
     <p class="text-[11px] font-light text-ink-soft mt-1">© 2026 Nails by Dani. Todos los derechos reservados.</p>
   </footer>
+
+  <p class="bg-[#0B1220] text-white text-left md:text-center text-[13px] leading-5 pl-4 pr-24 md:px-4 py-1.5">Demo creada por Pablo Dev. El estudio, las opiniones y los datos son de ejemplo. <a href="https://wa.me/523328412707?text=Hola%20Pablo%2C%20vi%20la%20demo%20de%20Nails%20by%20Dani%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="inline-block px-1 py-1.5 font-semibold text-[#22D3EE] underline underline-offset-4">WhatsApp 33 2841 2707</a></p>
 </main>
 
 <!-- WhatsApp flotante -->
-<a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed z-50 right-5 bottom-24 md:bottom-8 md:right-8 flex items-center justify-center w-14 h-14 rounded-full bg-secondary text-on-secondary shadow-[0_8px_24px_-4px_rgba(44,105,76,0.35)] transition hover:scale-105 active:scale-95"><span class="material-symbols-outlined text-[26px]">chat</span></a>
+<a href="https://wa.me/523328412707?text=Hola%20Pablo%2C%20vi%20la%20demo%20de%20Nails%20by%20Dani%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed z-50 right-5 bottom-24 md:bottom-8 md:right-8 flex items-center justify-center w-14 h-14 rounded-full bg-secondary text-on-secondary shadow-[0_8px_24px_-4px_rgba(44,105,76,0.35)] transition hover:scale-105 active:scale-95"><span class="material-symbols-outlined text-[26px]">chat</span></a>
 
 <!-- Bottom nav: solo móvil -->
 <nav class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(42,29,24,0.04)]" style="padding-bottom:env(safe-area-inset-bottom,0px)" aria-label="Navegación móvil">
